@@ -1,0 +1,2 @@
+![image](https://github.com/user-attachments/assets/7b19cf6f-e231-4864-86cd-79eeb168427f)
+In this the page the user can add the book to their Libary, by entering in the title, author, year, genre , and a poster url link
